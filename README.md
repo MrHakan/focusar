@@ -8,6 +8,25 @@ face-down — optionally inside an AR zone anchored to your desk — and the
 accelerometer, gyroscope, and linear accelerometer keep it there. Every focused
 minute earns a credit, and every credit buys a minute of screen time back.
 
+## Download
+
+Get the files from the [latest release](https://github.com/MrHakan/focusar/releases/latest) (v0.2-build.3):
+
+| Platform | File | Notes |
+| --- | --- | --- |
+| Android, most phones (64-bit) | `FocusAR-Android-arm64-v8a.apk` (~33 MB) | Recommended. Smaller build for arm64 devices |
+| Android, any device | `FocusAR-Android.apk` (~78 MB) | Universal APK with all CPU architectures |
+| iPhone | `FocusAR-iOS-unsigned.ipa` (~9 MB) | Unsigned; for developers only (see below) |
+
+**Android:** requires Android 9 (API 28) or newer. Download the APK on the phone, open it and
+allow "Install unknown apps" for your browser or file manager when asked. The APK is
+debug-signed for testing, so Play Protect may warn about it. AR placement needs an
+ARCore-supported device; the motion-sensor mode works without AR or camera access.
+
+**iPhone:** requires iOS 13 or newer and an ARKit-capable iPhone for AR. The `.ipa` is not
+signed, so it cannot be installed as it is: you must re-sign it with your own Apple Developer
+certificate and provisioning profile (or build from source with Xcode, see [Run](#run)).
+
 ## Flow
 
 1. Pick a **Deep block** (25/45/60/90 minutes, counts down) or **Earn screen
