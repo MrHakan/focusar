@@ -1,5 +1,8 @@
 # FocusAR
 
+[![Downloads](https://img.shields.io/github/downloads/MrHakan/focusar/total?style=for-the-badge&logo=github&label=downloads&color=ec4899)](https://github.com/MrHakan/focusar/releases)
+[![Latest release](https://img.shields.io/github/v/release/MrHakan/focusar?style=for-the-badge&include_prereleases&label=release&color=1f2937)](https://github.com/MrHakan/focusar/releases/latest)
+
 FocusAR is a Flutter focus timer for Android and iPhone. You put the phone
 face-down — optionally inside an AR zone anchored to your desk — and the
 accelerometer, gyroscope, and linear accelerometer keep it there. Every focused
